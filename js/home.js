@@ -24,15 +24,4 @@
     }));
     document.querySelectorAll('[data-count]').forEach((el) => observer.observe(el));
   }
-
-  // Ohne Server: Die Nachricht wird im E-Mail-Programm der Besucher vorbereitet.
-  const form = document.getElementById('contact-form');
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const { name, email, message } = Object.fromEntries(new FormData(form));
-    const subject = encodeURIComponent(`Anfrage von ${name}`);
-    const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
-    document.getElementById('form-note').hidden = false;
-    window.location.href = `mailto:${form.dataset.mail}?subject=${subject}&body=${body}`;
-  });
 })();

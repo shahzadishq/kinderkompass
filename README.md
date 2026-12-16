@@ -11,6 +11,6 @@ Lokal ansehen: `python3 -m http.server`, dann `http://localhost:8000/anfrage.htm
 Hinweise:
 
 - Die Bilder der Startseite werden direkt von kinderkompass24.de geladen. Vor einem Umzug der Domain müssen sie ins Repo kopiert werden.
-- Das Kontaktformular öffnet das E-Mail-Programm, da es keinen Server gibt.
+- Das fünfstufige Formular steht auch auf der Startseite (`css/home-form.css`, gemeinsames Skript `js/anfrage.js`). Es ist ein Prototyp und versendet keine Daten. Textänderungen in beiden HTML-Dateien vornehmen.
 - Unterseiten (FAQ, Jobs, Impressum usw.) verlinken auf die bestehende Website.
 - Icons: Tabler Icons (MIT). Schriften: Amaranth und Prompt (OFL).
