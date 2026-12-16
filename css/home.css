@@ -107,11 +107,11 @@ h2.big{font-size:clamp(32px,4vw,55px)}
 .info-box a:hover,.site-footer a:hover{text-decoration:underline}
 
 .contact{padding:30px 0 50px}
-.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) 600px;gap:50px;align-items:start}
+.contact-head{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:50px;align-items:center;margin-bottom:45px}
 .contact h2{color:var(--deep);font-size:clamp(34px,4vw,55px)}
-.contact .dots{margin:28px auto 32px}
-.contact-grid>div>p{max-width:610px}
-.circles{display:flex;justify-content:space-around;gap:12px;margin-top:38px}
+.contact .dots{margin:20px 0 22px}
+.contact-head p{max-width:610px}
+.circles{display:flex;justify-content:space-around;gap:12px}
 .circles div{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:0 1 178px;min-width:0;aspect-ratio:1;border:5px solid #d9d9d9;border-radius:50%;background:var(--c);color:#fff;text-align:center;font:400 16px/1.2 Amaranth,sans-serif}
 .circles strong{font:700 48px/1.15 Amaranth,sans-serif}
 .circles b{font-size:16px}
@@ -129,7 +129,7 @@ h2.big{font-size:clamp(32px,4vw,55px)}
 
 @media(max-width:1180px){
 .welcome-grid{grid-template-columns:1fr 1fr;gap:40px}
-.contact-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+.contact-head{grid-template-columns:minmax(0,1fr);gap:34px}
 .footer-grid{grid-template-columns:1fr 1fr;gap:10px 40px}.site-footer h3{margin-top:24px}
 .special-grid{grid-template-columns:1fr 260px 1fr}
 }
@@ -149,7 +149,7 @@ h2.big{font-size:clamp(32px,4vw,55px)}
 @media(max-width:820px){
 .hero{min-height:520px}.hero p{font-size:19px;line-height:1.45}
 .welcome{padding:60px 0 90px}.welcome h2.big{margin-top:60px}
-.welcome-grid,.contact-grid,.special-grid,.cards,.info-box{grid-template-columns:minmax(0,1fr)}
+.welcome-grid,.special-grid,.cards,.info-box{grid-template-columns:minmax(0,1fr)}
 .welcome-grid,.cards{padding:0}
 .card,.service{padding-inline:16px}.service{padding-bottom:22px}.card{padding-bottom:26px}
 .special-grid{gap:24px}.special-grid img{max-width:320px;margin:auto}
