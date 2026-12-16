@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Klickprototyp für eine Anfrage zur Schul- oder Kitabegleitung.">
+<title>Schul- oder Kitabegleitung anfragen</title>
+<link rel="stylesheet" href="css/anfrage.css">
+</head>
+<body>
+<header class="site-header"><div class="site-header-inner"><a class="wordmark" href="#begleitung"><span class="wordmark-mark" aria-hidden="true"><svg viewBox="0 0 30 30" fill="#ddecad"><path d="M13.5 22C8 19.500 5.500 14.500 6.500 8.500C11.500 9.500 14.500 14 13.500 22Z"/><path d="M13.500 22C12.500 14.500 16.500 9.500 24.500 9C24.500 16 20 21 13.500 22Z"/></svg></span><span>Schul- und Kitabegleitung</span></a></div>
+</header>
+<p class="demo-notice" role="note"><strong>Demo.</strong> Bitte nur Beispieldaten eingeben. Das Absenden wird simuliert.</p>
+<main class="intake" id="begleitung">
+<div class="intro">
+<h1>Schul- oder Kitabegleitung anfragen</h1>
+<p class="intro-copy">Wir melden uns bei Ihnen und klären gemeinsam, welche Begleitung passt.</p>
+<div class="intro-note"><span class="intro-note-mark" aria-hidden="true">i</span><div><strong>Die Anfrage ist unverbindlich.</strong><p>Unterlagen können Sie bei Bedarf später nachreichen.</p></div>
+</div>
+</div>
+<div>
+<section class="form-card" id="anfrage" aria-label="Anfrageformular für eine Begleitung">
+<form id="intake-form" novalidate>
+<div class="progress" id="progress"><span id="progress-label" aria-live="polite">1 von 5</span><div class="progress-track" aria-hidden="true"><span class="current"></span><span></span><span></span><span></span><span></span></div>
+</div>
+<section class="stage" id="stage-person" aria-labelledby="heading-person">
+<h2 id="heading-person" tabindex="-1">Wer braucht Begleitung?</h2>
+<p class="stage-intro">Hier geht es um die Person, für die Sie Begleitung suchen.</p>
+<div class="field-pair"><div class="field"><label for="person-first">Vorname</label>
+<input id="person-first" name="person-first" type="text" required autocomplete="off"></div>
+<div class="field"><label for="person-last">Nachname</label>
+<input id="person-last" name="person-last" type="text" required autocomplete="off"></div>
+</div><div class="field-pair"><div class="field"><label for="person-salutation">Anrede</label>
+<select id="person-salutation" name="person-salutation" required><option value="">Bitte wählen</option><option value="Herr">Herr</option><option value="Frau">Frau</option><option value="Ohne Anrede">Ohne Anrede</option></select></div>
+<div class="field"><label for="person-birth">Geburtsdatum</label>
+<input id="person-birth" name="person-birth" type="date" required></div>
+</div><details class="disclosure"><summary>Privatadresse ergänzen <span class="optional">(freiwillig)</span></summary><div class="disclosure-body"><div class="street-row"><div class="field"><label for="home-street">Straße</label>
+<input id="home-street" name="home-street" type="text" autocomplete="address-line1"></div>
+<div class="field"><label for="home-number">Hausnr.</label>
+<input id="home-number" name="home-number" type="text"></div>
+</div><div class="locality-row"><div class="field"><label for="home-zip">PLZ</label>
+<input id="home-zip" name="home-zip" type="text" autocomplete="postal-code" inputmode="numeric" maxlength="5" pattern="[0-9]{5}"></div>
+<div class="field"><label for="home-city">Ort</label>
+<input id="home-city" name="home-city" type="text" autocomplete="address-level2"></div>
+</div></div>
+</details>
+</section>
+<section class="stage" id="stage-facility" aria-labelledby="heading-facility" hidden>
+<h2 id="heading-facility" tabindex="-1">Wo findet die Begleitung statt?</h2>
+<div class="field"><label for="facility-type">Welche Art von Einrichtung ist es? <span class="optional" data-open-facility hidden>(freiwillig)</span></label>
+<select id="facility-type" name="facility-type" required data-known-facility><option value="">Bitte wählen</option><option value="Krippe">Krippe</option><option value="Kindergarten">Kindergarten</option><option value="Haus für Kinder">Haus für Kinder</option><option value="Hort">Hort</option><option value="Grundschule">Grundschule</option><option value="Mittelschule">Mittelschule</option><option value="Realschule">Realschule</option><option value="Gesamtschule">Gesamtschule</option><option value="Gymnasium">Gymnasium</option><option value="Fördereinrichtung">Fördereinrichtung</option><option value="Ausbildung / Beruf">Ausbildung / Beruf</option><option value="Universität / Hochschule">Universität / Hochschule</option><option value="Sonstiges">Sonstiges</option></select></div>
+<label class="inline-check"><input type="checkbox" id="facility-open" name="facility-open"><span>Die Einrichtung steht noch nicht fest.</span></label>
+<div id="facility-known"><div class="field"><label for="facility-name">Name der Einrichtung</label>
+<input id="facility-name" name="facility-name" type="text" required data-known-facility autocomplete="off"></div>
+<div class="street-row"><div class="field"><label for="facility-street">Straße</label>
+<input id="facility-street" name="facility-street" type="text" required data-known-facility autocomplete="off"></div>
+<div class="field"><label for="facility-number">Hausnr.</label>
+<input id="facility-number" name="facility-number" type="text" required data-known-facility autocomplete="off"></div>
+</div></div>
+<p class="hint" id="facility-open-hint" hidden>Wenn der Ort schon bekannt ist, tragen Sie ihn hier ein.</p><div class="locality-row"><div class="field"><label for="facility-zip">PLZ <span class="optional" data-open-facility hidden>(freiwillig)</span></label>
+<input id="facility-zip" name="facility-zip" type="text" required data-known-facility autocomplete="off" inputmode="numeric" maxlength="5" pattern="[0-9]{5}"></div>
+<div class="field"><label for="facility-city">Ort <span class="optional" data-open-facility hidden>(freiwillig)</span></label>
+<input id="facility-city" name="facility-city" type="text" required data-known-facility autocomplete="off"></div>
+</div><details class="disclosure" id="facility-extra"><summary>Klasse, Gruppe oder Ansprechperson ergänzen</summary><div class="disclosure-body"><div class="field"><label for="facility-group">Klasse oder Gruppe <span class="optional">(freiwillig)</span></label>
+<input id="facility-group" name="facility-group" type="text"></div>
+<div class="field"><label for="facility-contact">Ansprechperson in der Einrichtung <span class="optional">(freiwillig)</span></label>
+<input id="facility-contact" name="facility-contact" type="text"></div>
+<div class="field"><label for="facility-email">E-Mail der Ansprechperson <span class="optional">(freiwillig)</span></label>
+<input id="facility-email" name="facility-email" type="email"></div>
+<div class="field"><label for="facility-phone">Telefon der Ansprechperson <span class="optional">(freiwillig)</span></label>
+<input id="facility-phone" name="facility-phone" type="tel"></div>
+</div></details>
+</section>
+<section class="stage" id="stage-needs" aria-labelledby="heading-needs" hidden>
+<h2 id="heading-needs" tabindex="-1">Was hilft im Alltag?</h2>
+<fieldset class="field" aria-describedby="needs-hint"><legend>In welchen Situationen wird Unterstützung gebraucht? <span class="optional">(freiwillig)</span></legend><p class="hint" id="needs-hint">Mehrere Antworten sind möglich.</p><div class="choices two"><label class="choice"><input type="checkbox" name="need" value="lernen"><span>Unterricht oder Gruppe</span></label>
+<label class="choice"><input type="checkbox" name="need" value="pausen"><span>Pausen und Übergänge</span></label>
+<label class="choice"><input type="checkbox" name="need" value="struktur"><span>Orientierung und Struktur</span></label>
+<label class="choice"><input type="checkbox" name="need" value="kommunikation"><span>Kommunikation und Miteinander</span></label>
+<label class="choice"><input type="checkbox" name="need" value="mobilitaet"><span>Mobilität</span></label>
+<label class="choice"><input type="checkbox" name="need" value="pflege"><span>Pflege im Alltag</span></label>
+</div>
+</fieldset><div class="field"><label for="everyday">Was ist dabei schwierig und was hilft schon? <span class="optional">(freiwillig)</span></label>
+<p class="hint" id="example-hint">Zum Beispiel „Nach der Pause hilft ein fester Ablauf.“</p><textarea id="everyday" name="everyday" rows="2" aria-describedby="example-hint"></textarea></div>
+<div class="field"><label for="start">Ab wann wird die Begleitung gebraucht?</label>
+<select id="start" name="start" required><option value="">Bitte wählen</option><option value="bald">Möglichst bald</option><option value="eintritt">Zum Schul- oder Kitastart</option><option value="datum">Zum Wunschdatum</option><option value="offen">Noch offen</option></select></div>
+<div class="field branch" id="date-field" hidden><label for="desired-date">Welches Datum passt für Sie?</label>
+<input type="date" id="desired-date" name="desired-date" required></div>
+<details class="disclosure"><summary>Zeiten und Schulweg ergänzen <span class="optional">(freiwillig)</span></summary><div class="disclosure-body"><div class="field"><label for="scope">Wie viel Begleitung wird voraussichtlich gebraucht?</label>
+<select id="scope" name="scope"><option value="">Bitte wählen</option><option value="Den ganzen Schul- oder Kitatag">Den ganzen Schul- oder Kitatag</option><option value="Nur zu bestimmten Zeiten">Nur zu bestimmten Zeiten</option><option value="Noch unklar">Noch unklar</option></select></div>
+<div class="field"><label for="times">Welche Tage oder Uhrzeiten sind schon bekannt?</label>
+<input id="times" name="times" type="text" placeholder="z. B. Mo bis Do, 8 bis 12 Uhr"></div>
+<div class="field"><label for="route">Wird auch auf dem Weg zur Einrichtung Begleitung gebraucht?</label>
+<select id="route" name="route"><option value="">Bitte wählen</option><option value="Ja">Ja</option><option value="Nein">Nein</option><option value="Noch unklar">Noch unklar</option></select></div>
+</div></details>
+</section>
+<section class="stage" id="stage-funding" aria-labelledby="heading-funding" hidden>
+<h2 id="heading-funding" tabindex="-1">Antrag und Bewilligung</h2>
+<fieldset class="field" aria-describedby="funding-hint"><legend>Was trifft auf den Antrag beim Amt zu?</legend><p class="hint" id="funding-hint">Sie können auch vor der Bewilligung anfragen.</p><div class="choices two"><label class="choice"><input type="radio" name="funding" value="offen" required><span>Noch nicht gestellt</span></label>
+<label class="choice"><input type="radio" name="funding" value="gestartet" required><span>Beim Amt eingereicht</span></label>
+<label class="choice"><input type="radio" name="funding" value="bewilligt" required><span>Bewilligt</span></label>
+<label class="choice"><input type="radio" name="funding" value="unbekannt" required><span>Weiß ich noch nicht</span></label>
+</div>
+</fieldset><div class="branch award" id="award" hidden><h3>Was steht im Bewilligungsbescheid?</h3><p class="hint">Wenn Sie die Angaben zur Hand haben, können Sie sie hier eintragen.</p><div class="field-pair"><div class="field"><label for="qualification">Bewilligte Qualifikation</label>
+<select id="qualification" name="qualification"><option value="">Bitte wählen</option><option value="HK">Hilfskraft (HK)</option><option value="PH">Pädagogische Hilfskraft (PH)</option><option value="FK">Fachkraft (FK)</option></select></div>
+<div class="field"><label for="hours">Bewilligte Wochenstunden</label>
+<input id="hours" name="hours" type="number" min="0" step="any" placeholder="z. B. 20"></div>
+</div></div>
+<details class="disclosure" id="office-details"><summary>Amt und Ansprechperson ergänzen</summary><div class="disclosure-body"><div class="field"><label for="office-name">Name des zuständigen Amts <span class="optional">(falls bekannt)</span></label>
+<input id="office-name" name="office-name" type="text"></div>
+<div class="field"><label for="officer">Name der Ansprechperson <span class="optional">(falls bekannt)</span></label>
+<input id="officer" name="officer" type="text"></div>
+<details class="disclosure sub-disclosure"><summary>E-Mail und Telefon des Amts ergänzen</summary><div class="disclosure-body"><div class="field"><label for="office-email">E-Mail der Ansprechperson <span class="optional">(freiwillig)</span></label>
+<input id="office-email" name="office-email" type="email"></div>
+<div class="field"><label for="office-phone">Telefon der Ansprechperson <span class="optional">(freiwillig)</span></label>
+<input id="office-phone" name="office-phone" type="tel"></div>
+</div></details></div>
+</details>
+</section>
+<section class="stage" id="stage-contact" aria-labelledby="heading-contact" hidden>
+<h2 id="heading-contact" tabindex="-1">Wie erreichen wir Sie?</h2>
+<fieldset class="field" aria-describedby="contact-hint"><legend>Wer soll die Rückmeldung bekommen?</legend><p class="hint" id="contact-hint">Wir brauchen E-Mail-Adresse und Handynummer derselben Person.</p><div class="choices two"><label class="choice"><input type="radio" name="primary-contact" value="guardian" required><span>Erziehungs&shy;berechtigte Person</span></label>
+<label class="choice"><input type="radio" name="primary-contact" value="person" required><span>Betreute Person selbst</span></label>
+</div>
+</fieldset><div id="contacts" hidden><div class="branch" id="main-contact"></div>
+<details class="disclosure" id="contact-extras"><summary>Kontaktwunsch und weitere Personen</summary><div class="disclosure-body"><fieldset class="field"><legend>Wie sollen wir uns zuerst melden? <span class="optional">(freiwillig)</span></legend><div class="choices two"><label class="choice"><input type="radio" name="reach" value="telefon"><span>Per Telefon</span></label>
+<label class="choice"><input type="radio" name="reach" value="email"><span>Per E-Mail</span></label>
+</div>
+</fieldset><details class="disclosure sub-disclosure" id="alternate-details"><summary id="alternate-label">Weitere Kontaktdaten ergänzen</summary><div class="disclosure-body" id="alternate-contact"><div id="person-contact"><div class="field"><label for="person-email">E-Mail-Adresse der betreuten Person</label>
+<input id="person-email" name="person-email" type="email" data-primary-field></div>
+<div class="field"><label for="person-mobile">Handynummer der betreuten Person</label>
+<input id="person-mobile" name="person-mobile" type="tel" data-primary-field></div>
+</div><div id="guardian-contact"><div class="field-pair"><div class="field"><label for="guardian-first">Ihr Vorname</label>
+<input id="guardian-first" name="guardian-first" type="text" data-primary-field></div>
+<div class="field"><label for="guardian-last">Ihr Nachname</label>
+<input id="guardian-last" name="guardian-last" type="text" data-primary-field></div>
+</div><div class="guardian-extras-row"><div class="field"><label for="guardian-salutation">Anrede <span class="optional">(freiwillig)</span></label>
+<select id="guardian-salutation" name="guardian-salutation"><option value="">Bitte wählen</option><option value="Herr">Herr</option><option value="Frau">Frau</option><option value="Ohne Anrede">Ohne Anrede</option></select></div>
+<div class="field"><label for="guardian-mobile">Ihre Handynummer</label>
+<input id="guardian-mobile" name="guardian-mobile" type="tel" data-primary-field></div>
+</div><div class="field"><label for="guardian-email">Ihre E-Mail-Adresse</label>
+<input id="guardian-email" name="guardian-email" type="email" data-primary-field></div>
+</div></div>
+</details><details class="disclosure sub-disclosure"><summary>Zweite erziehungsberechtigte Person ergänzen</summary><div class="disclosure-body"><div class="field-pair"><div class="field"><label for="second-first">Vorname</label>
+<input id="second-first" name="second-first" type="text"></div>
+<div class="field"><label for="second-last">Nachname</label>
+<input id="second-last" name="second-last" type="text"></div>
+</div><div class="guardian-extras-row"><div class="field"><label for="second-salutation">Anrede</label>
+<select id="second-salutation" name="second-salutation"><option value="">Bitte wählen</option><option value="Herr">Herr</option><option value="Frau">Frau</option><option value="Ohne Anrede">Ohne Anrede</option></select></div>
+<div class="field"><label for="second-mobile">Handynummer</label>
+<input id="second-mobile" name="second-mobile" type="tel"></div>
+</div><div class="field"><label for="second-email">E-Mail-Adresse</label>
+<input id="second-email" name="second-email" type="email"></div>
+</div></details></div>
+</details></div>
+<div class="privacy"><p>Mit dem Absenden bestätigen Sie Ihr Interesse an einer Vermittlung.</p><button class="text-link" id="open-privacy" type="button">Datenschutzhinweise ansehen</button><div class="field privacy-field"><label class="inline-check"><input type="checkbox" id="privacy-read" name="privacy-read" required><span>Ich habe die Datenschutzhinweise gelesen.</span></label>
+</div>
+</div>
+</section>
+<div class="actions"><button class="back-button" id="go-back" type="button" hidden><span aria-hidden="true">←</span> Zurück</button><button class="primary" type="submit"><span id="action-label">Weiter</span><span class="button-arrow" aria-hidden="true">→</span></button></div>
+</form>
+<section class="confirmation" id="confirmation" hidden>
+<div class="confirm-icon" aria-hidden="true"></div>
+<h2 id="confirmation-heading" tabindex="-1">Ihre Anfrage ist angekommen.</h2>
+<p class="confirm-intro">Vielen Dank. <span id="confirmation-channel">Wir melden uns bei Ihnen.</span> Gemeinsam besprechen wir, welche Begleitung passt.</p>
+<div class="confirm-detail"><h3>Das besprechen wir mit Ihnen</h3><p>Den Unterstützungsbedarf, einen möglichen Start und welche Angaben wir für die weitere Planung brauchen.</p></div>
+<a class="confirmation-home" href="#begleitung"><span aria-hidden="true">←</span> Zur Übersicht</a>
+</section>
+</section>
+<footer class="prototype-note">Klickprototyp. Eingaben bleiben in der lokalen Vorschau.</footer>
+</div>
+</main>
+<dialog id="privacy-dialog" aria-labelledby="privacy-title"><h2 id="privacy-title">Datenschutzhinweise</h2><p>Im veröffentlichten Formular führt dieser Hinweis zur Datenschutzerklärung des Anbieters. Der Klickprototyp versendet keine Eingaben.</p><form method="dialog"><button class="primary">Schließen</button></form></dialog>
+<script src="js/anfrage.js"></script>
+</body>
+</html>
