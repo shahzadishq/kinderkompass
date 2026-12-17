@@ -27,6 +27,9 @@
 .fx-tags{display:flex;flex-wrap:wrap;gap:6px}
 .fx-tags span{padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.13);font-size:13px;line-height:1.3}
 .fx-tags .ph{padding:0;background:none;color:#b4cad4}
+.fx-ap{display:flex;gap:12px;align-items:center;margin-top:auto;padding:14px;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:rgba(0,0,0,.16)}
+.fx-ap svg{flex:none;width:38px;height:38px;padding:8px;border-radius:12px;background:rgba(244,174,0,.18);color:var(--hot);stroke-width:1.8}
+.fx-ap b{display:block;font:700 15px/1.3 var(--head)}.fx-ap small{display:block;margin-top:2px;color:#b4cad4;font-size:13px;line-height:1.4}
 /* Hauptbereich */
 .fx-main{display:flex;flex-direction:column;gap:20px;min-width:0;padding:clamp(24px,3.4vw,46px);background:linear-gradient(#fff,#f8fcfe)}
 .fx-mtop{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;color:var(--mute);font-size:14px}
@@ -96,7 +99,6 @@
 .fx-back:hover{color:var(--ink)!important}
 .fx-next{margin-left:auto;min-height:58px;padding:0 30px;border:0;border-radius:999px;background:var(--accent);color:#fff!important;font:700 18px/1 var(--head)!important;white-space:nowrap;cursor:pointer;transition:background .25s}
 .fx-next:hover{background:var(--rail)}
-.fx-note{margin:16px 4px 0;color:#586872;font-size:13px}
 /* Abschluss */
 .fx-done{align-items:flex-start}
 .fx-dico{display:grid;place-items:center;width:64px;height:64px;margin:10px;border-radius:50%;background:var(--accent);color:#fff;box-shadow:0 0 0 10px rgba(0,122,167,.14);animation:fxPop .5s var(--ease)}
@@ -113,7 +115,7 @@
 @media(max-width:900px){
 .fx{grid-template-columns:minmax(0,1fr);min-height:0}
 .fx-rail{padding:20px 20px 18px;gap:14px}
-.fx-sum,.fx-steps b,.fx-steps em{display:none}
+.fx-sum,.fx-ap,.fx-steps b,.fx-steps em{display:none}
 .fx-steps{flex-direction:row;justify-content:space-between;gap:0}
 .fx-steps::before{content:"";position:absolute;left:19px;right:19px;top:21px;height:2px;background:rgba(255,255,255,.2)}
 .fx-steps li{position:relative;z-index:1}
