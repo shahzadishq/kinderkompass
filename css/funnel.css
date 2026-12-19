@@ -184,3 +184,5 @@
 .fx-dico{background:var(--hot);box-shadow:0 0 0 10px rgba(244,174,0,.2)}
 .fx-again{border:2px solid var(--accent);color:var(--deep)}
 @media(max-width:900px){.fx-steps .n{background:#0a9fdc}.fx-logo{padding:8px 12px}.fx-logo img{width:120px}}
+/* Rand und Schatten rundum, auch oben */
+.fx{box-shadow:0 0 0 2px #cdeaf6,0 5px 0 2px #33c5f8,0 4px 40px -6px rgba(0,122,167,.28)}
