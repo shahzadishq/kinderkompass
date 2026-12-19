@@ -132,3 +132,55 @@
 .fx-next{padding:0 22px}.fx-more summary{padding-inline:14px}.fx-body{padding-inline:14px}.fx-body .fx-body{padding-inline:12px}
 }
 @media(prefers-reduced-motion:reduce){.fx *{animation:none!important;transition:none!important}}
+
+/* KinderKompass24-Stil: Farben und Boxen wie auf der übrigen Seite */
+.fx,.fx-dialog{--rail:#00aff0;--ink:#007aa7;--accent:#00aff0;--deep:#007aa7;--line:#cdeaf6;--bg:#e6f7fd}
+.fx{border-radius:30px;box-shadow:0 5px 0 #33c5f8,0 30px 60px -40px rgba(0,122,167,.45);border:0}
+.fx-rail{background:linear-gradient(160deg,#00aff0,#0a9fdc)}
+.fx-logo{align-self:flex-start;padding:10px 16px;border-radius:20px;background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.08)}
+.fx-logo img{display:block;width:150px;height:auto}
+.fx-kick,.fx-tags .ph,.fx-ap small{color:rgba(255,255,255,.88)}
+.fx-pc{font-weight:700}
+.fx-pb{background:rgba(255,255,255,.3)}
+.fx-steps button{color:rgba(255,255,255,.85)}
+.fx-steps .n{border-color:rgba(255,255,255,.6)}
+.fx-steps .on button{background:rgba(255,255,255,.2)}
+.fx-steps .on .n{color:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.3)}
+.fx-steps em svg{color:#fff}
+.fx-steps .done:not(.on) .n{border-color:#fff}
+.fx-sum{border-top-color:rgba(255,255,255,.3)}
+.fx-tags span:not(.ph){background:#fff;color:var(--deep);font-weight:600}
+.fx-ap{border:0;background:var(--hot);color:#fff}
+.fx-ap svg{background:rgba(255,255,255,.25);color:#fff}
+.fx-ap small{color:#fff}
+.fx-main{background:#fff}
+.fx-st h3{color:var(--deep)}
+/* Auswahl-Kacheln wie die farbigen Karten der Seite */
+.fx-o>span{border:2px solid var(--line);border-radius:22px}
+.fx-o>span:hover{border-color:var(--accent);box-shadow:0 5px 0 #b9e6f8}
+.fx-o i{color:var(--deep)}
+.fx-o input:checked+span{border-color:var(--accent);background:var(--accent);box-shadow:0 5px 0 #33c5f8}
+.fx-o input:checked+span b{color:#fff;font-weight:600}
+.fx-o input:checked+span i{background:#fff;color:var(--accent)}
+.fx-o input:checked+span .tick{border-color:#fff;background:var(--hot)}
+.fx-c span{border:2px solid var(--line)}
+.fx-c span:hover{border-color:var(--accent)}
+.fx-c input:checked+span{border-color:var(--accent);background:var(--accent);font-weight:600}
+.fx-unsure input:checked+span{border-color:var(--accent);background:var(--bg);color:var(--deep)}
+.fx .fld input,.fx textarea{border:2px solid var(--line);border-radius:30px;padding-inline:18px}
+.fx textarea{border-radius:22px}
+.fx .fld input:focus,.fx textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(0,175,240,.18)}
+.fx-more{border:2px solid var(--line);border-radius:22px}
+.fx-more summary{border-radius:22px}
+.fx-more summary::after{border-color:var(--deep)}
+.fx-body .fx-more{background:#f4fbfe}
+.fx-box{border:4px solid var(--hot);border-radius:22px}
+.fx-link{color:var(--deep)!important}
+.fx-branch{border-left-color:var(--hot)}
+.fx-demo{background:#fff1cc}
+/* Buttons wie „Jetzt anfragen“ */
+.fx-next{background:var(--hot);border-radius:30px;box-shadow:0 5px 0 #d89a00}
+.fx-next:hover{background:var(--accent);box-shadow:0 5px 0 #33c5f8}
+.fx-dico{background:var(--hot);box-shadow:0 0 0 10px rgba(244,174,0,.2)}
+.fx-again{border:2px solid var(--accent);color:var(--deep)}
+@media(max-width:900px){.fx-steps .n{background:#0a9fdc}.fx-logo{padding:8px 12px}.fx-logo img{width:120px}}
