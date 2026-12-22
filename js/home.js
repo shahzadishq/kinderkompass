@@ -4,6 +4,11 @@
   const menu = document.getElementById('menu');
   const toggle = document.querySelector('.menu-toggle');
   toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', menu.classList.toggle('open')));
+  menu.addEventListener('click', (event) => {
+    if (!event.target.closest('a[href^="#"]')) return;
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
   document.querySelectorAll('.sub-toggle').forEach((button) => {
     button.addEventListener('click', () => button.setAttribute('aria-expanded', button.parentElement.classList.toggle('open')));
   });
